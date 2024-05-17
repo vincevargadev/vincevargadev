@@ -1,12 +1,12 @@
 ## Hello
 
-* 💙&nbsp;&nbsp;  I'm working with Dart and Flutter. I'd love to see Dart become a popular full-stack language.
+<!--
+
+* 💙&nbsp;&nbsp;  I'm working with Dart and Flutter. 
 * 🎙&nbsp;&nbsp;  I'm the host of the [Flutter 101 Podcast](https://flutter101.dev/) and I published over 25 episodes thanks to the great guests that agreed to come and talk to me about Flutter and Dart. The podcast is available on [Google Podcasts](https://www.google.com/podcasts?feed=aHR0cHM6Ly9mZWVkcy5zaW1wbGVjYXN0LmNvbS9lU3labTZKOA%3D%3D), [Apple Podcasts](https://podcasts.apple.com/us/podcast/flutter-101-podcast/id1548010659), [Spotify](https://open.spotify.com/show/1hwHiSz7MODI6lnzvGDS43), [Amazon Music](https://music.amazon.de/podcasts/d7665f8b-4204-4778-83c5-fee33cf0c48d/Flutter-101-Podcast), [RSS](https://feeds.simplecast.com/eSyZm6J8), [on the web, and more](https://flutter101.dev/episodes)
 * 📦&nbsp;&nbsp;  I develop and maintain various open-source packages. I work on open-source Dart code in my free time and sometimes at work. My private work is available on [`pub.dev`](https://pub.dev) under the [`dartside.dev` publisher](https://pub.dev/publishers/dartside.dev/packages), and the packages I developed at [SMAHO](https://github.com/smaho-engineering) use the [`smaho.dev` publisher](https://pub.dev/publishers/smaho.dev/packages). My packages reached over 350 likes on `pub.dev`.
 * 🗣&nbsp;&nbsp;  I launched and organized the [Flutter meetups in Munich](https://meetup.com/Flutter-Munich/) that is now one of the largest user groups focusing on Flutter in Germany with over 800 members and 20 events. Some of the community talks are [available on our YouTube channel](https://www.youtube.com/channel/UC-ts4XH21boCnblu8YK9TsA).
 * 🎯&nbsp;&nbsp;  I talked at various meetups and conferences. I gave talks about Flutter plugin development, null safety migration, full-stack Dart and introductory Flutter and Dart topics. You can see most of my presentations at [`github.com/dartsidedev/presentations`](https://github.com/dartsidedev/presentations).
-* ⚛&nbsp;&nbsp;  I studied Physics at the university and I'm a self-taught software developer.
-* 🇪🇺&nbsp;&nbsp;  As a Hungarian, living and working in Munich, I enjoy learning languages. Just imagine if I didn't! I speak English, Spanish, and German (though the biggest room in the world is the room for improvement).
 
 ## `--verbose`
 
@@ -43,49 +43,19 @@ We organize study jams, Flutter app demos, and hackathons in collaboration with 
 
 I gave [multiple presentations](https://github.com/dartsidedev/presentations) at these events:
 
-* Platform channels in Flutter: Interactions between Flutter and native hosts (iOS and Android).
-* Full-stack Dart: Using Dart on the backend, Aqueduct deep-dive.
-* Flutter as cross-platform technology: mobile, web, and desktop.
-* Develop and publish a custom widget package: the weekday selector.
+I started recording and editing some of the talks from the Flutter events and published the videos on [YouTube](https://www.youtube.com/channel/UC-ts4XH21boCnblu8YK9TsA). As our "personnel", equipment, and time available for editing were limited, the video quality might not always be perfect, but we've gotten much better over time!  
 
-I started recording and editing some of the talks from the Flutter events and published the videos on [YouTube](https://www.youtube.com/channel/UC-ts4XH21boCnblu8YK9TsA). As our "personnel", equipment, and time available for editing were limited, the video quality might not always be perfect, but we've gotten much better over time!
 
-<!--
-**vargavince91/vargavince91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://github.com/vincevargadev/vincevargadev/raw/master/SMAHO.gif?raw=true" alt="Animated GIF of the SMAHO app - Turn devices on and off, animations" height="600"/> 
+--->
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on Flutter, Dart.
-  * Link to open source packages from pub.dev: working on open source in my free time and at SMAHO (weekday selector, ESP-Touch, explain why they are cool, link to pub dev for all the packages)
-- Working at SMAHO, link open source GitHub organization
-- I was pretty good with JavaScript, TypeScript, Python, Java one day
-- 🌱 I’m currently learning Vim and Go.
-- Fun fact: studied physics, living in Germany, likes to (? more like have to) learn languages.
-- 📫 How to reach me: LinkedIn, GitHub, Twitter
-- Organizer of Flutter Munich Meetup page, LinkedIn, Twitter, GitHub, YouTube
-- Talks on YouTube: how far back should I go? CUDA?
-
-Where are all the social sites' icons at???
-GIFs: weekday selector
--->
-
-## Work
-
-### [SMAHO](https://smaho.com) - Software Developer
-
-> *Mar 2019 – Dec 2020*
->
-> As the first employee of this startup in the smart home IoT sector, I got to build the company’s Flutter mobile application and voice assistant functions.
-> * Built Flutter app using MQTT, ESP-Touch, and REST APIs for easy smart Wi-Fi plug setup and device control
-> * Developed Alexa Smart Home Skills and Google Smart Home Actions using TypeScript
-
-<img src="https://github.com/vincevargadev/vincevargadev/raw/master/SMAHO.gif?raw=true" alt="Animated GIF of the SMAHO app - Turn devices on and off, animations" height="600"/>
-
-## Badges, badges, badges
+## Badges, badges, badges, 🍄, 🍄‍🟫
 
 [![Badge: Vince Varga on LinkedIn: vincevargadev](https://img.shields.io/badge/LinkedIn-vincevargadev-0077B5.svg?logoWidth=20&labelColor=0077B5&color=293e4a&style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincevargadev/ "Visit Vince Varga's profile on LinkedIn")
 [![Badge: Vince Varga on Twitter: vincevargadev](https://img.shields.io/badge/Twitter-vincevargadev-1ea1f1.svg?logoWidth=20&labelColor=1ea1f1&color=18202c&style=plastic&logo=twitter&logoColor=white)](https://twitter.com/vincevargadev/ "Visit Vince Varga's profile on Twitter")
 [![Badge: Vince Varga on GitHub: vincevargadev](https://img.shields.io/badge/GitHub-vincevargadev-242a2f.svg?logoWidth=20&labelColor=242a2f&color=3f4448&style=plastic&logo=github&logoColor=white)](https://github.com/vincevargadev/ "Visit Vince Varga's profile on GitHub")
+
+<!--
 [![Badge: Flutter Munich on Meetup](https://img.shields.io/badge/Meetup-Flutter%E2%80%92Munich-f7415f.svg?logoWidth=20&labelColor=f7415f&color=00455d&style=plastic&logo=meetup&logoColor=white)](https://meetup.com/Flutter-Munich/ "Join Flutter Munich next event on Meetup")
 [![Badge: Flutter Munich on YouTube](https://img.shields.io/badge/YouTube-Flutter%20Munich-ff0101.svg?logoWidth=20&labelColor=ff0101&color=191919&style=plastic&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC-ts4XH21boCnblu8YK9TsA "Watch Flutter Munich's videos on YouTube")
 [![Badge: Flutter Munich on LinkedIn](https://img.shields.io/badge/LinkedIn-Flutter%E2%80%92Munich-0077B5.svg?logoWidth=20&labelColor=0077B5&color=293e4a&style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/Flutter-Munich "Read updates from Flutter Munich on LinkedIn")
