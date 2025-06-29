@@ -1,6 +1,7 @@
 ## Hello there! 👋
 
 * I'm Vince Varga, a software developer based in Germany 🇩🇪🇭🇺
+* I'm a freelance developer available for projects, both long-term and short-term, and on a part-time or full-time basis. I have experience building mobile apps, web backend, and frontend, but I'm happy to tackle any problem 👷🏻‍♂️
 * I've been working with Flutter since its 1.0 release, contributing to a variety of interesting projects, from IoT and e-commerce to project management solutions 💙📱
 * When I'm not working with Flutter, I'm reading about mobile app development frameworks, I'm learning Rust, building different fun hobby projects with it, and exploring crypto and blockchain topics, often tinkering with text editors and my dev environment 🕊️🦀🤑🤓
 * Outside of programming, I spend time with my beautiful wife and our adorable children 👩🏻‍❤️‍👨🏻🦁🐯
