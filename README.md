@@ -1,4 +1,12 @@
-## Hello
+## Hello there! 👋
+
+* I'm Vince Varga, a software developer based in Germany 🇩🇪🇭🇺
+* I've been working with Flutter since its 1.0 release, contributing to a variety of interesting projects, from IoT and e-commerce to project management solutions 💙📱
+* When I'm not working with Flutter, I'm reading about mobile app development frameworks, I'm learning Rust, building different fun hobby projects with it, and exploring crypto and blockchain topics, often tinkering with text editors and my dev environment 🕊️🦀🤑🤓
+* Outside of programming, I spend time with my beautiful wife and our adorable children 👩🏻‍❤️‍👨🏻🦁🐯
+* If there's extra time, I enjoy running, cooking, and spending time in the garden 🏃🏻‍♂️🍲🫐
+* You can find me on [X](https://x.com/vincevargadev), [LinkedIn](https://www.linkedin.com/in/vincevargadev/), and Farcaster, or visit my website at [vincevarga.dev](https://vincevarga.dev) ✍🏻🗣️💩
+* Before our first child was born, I was an active member of the Flutter community, [contributing to open-source](https://pub.dev/publishers/dartside.dev/packages), [hosting a podcast](https://flutter101.dev/), [giving talks](https://github.com/vincevargadev/presentations_flutter_dart), and [organizing meetups](https://www.meetup.com/flutter-munich/) 🎤🧑🏻‍💻
 
 <!--
 
@@ -49,15 +57,17 @@ I started recording and editing some of the talks from the Flutter events and pu
 <img src="https://github.com/vincevargadev/vincevargadev/raw/master/SMAHO.gif?raw=true" alt="Animated GIF of the SMAHO app - Turn devices on and off, animations" height="600"/> 
 --->
 
+<!---
 ## Badges, badges, badges, 🍄, 🍄‍🟫
 
 [![Badge: Vince Varga on LinkedIn: vincevargadev](https://img.shields.io/badge/LinkedIn-vincevargadev-0077B5.svg?logoWidth=20&labelColor=0077B5&color=293e4a&style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincevargadev/ "Visit Vince Varga's profile on LinkedIn")
 [![Badge: Vince Varga on Twitter: vincevargadev](https://img.shields.io/badge/Twitter-vincevargadev-1ea1f1.svg?logoWidth=20&labelColor=1ea1f1&color=18202c&style=plastic&logo=twitter&logoColor=white)](https://twitter.com/vincevargadev/ "Visit Vince Varga's profile on Twitter")
 [![Badge: Vince Varga on GitHub: vincevargadev](https://img.shields.io/badge/GitHub-vincevargadev-242a2f.svg?logoWidth=20&labelColor=242a2f&color=3f4448&style=plastic&logo=github&logoColor=white)](https://github.com/vincevargadev/ "Visit Vince Varga's profile on GitHub")
 
-<!--
 [![Badge: Flutter Munich on Meetup](https://img.shields.io/badge/Meetup-Flutter%E2%80%92Munich-f7415f.svg?logoWidth=20&labelColor=f7415f&color=00455d&style=plastic&logo=meetup&logoColor=white)](https://meetup.com/Flutter-Munich/ "Join Flutter Munich next event on Meetup")
 [![Badge: Flutter Munich on YouTube](https://img.shields.io/badge/YouTube-Flutter%20Munich-ff0101.svg?logoWidth=20&labelColor=ff0101&color=191919&style=plastic&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC-ts4XH21boCnblu8YK9TsA "Watch Flutter Munich's videos on YouTube")
 [![Badge: Flutter Munich on LinkedIn](https://img.shields.io/badge/LinkedIn-Flutter%E2%80%92Munich-0077B5.svg?logoWidth=20&labelColor=0077B5&color=293e4a&style=plastic&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/Flutter-Munich "Read updates from Flutter Munich on LinkedIn")
 [![Badge: Flutter Munich on Twitter: @FlutterMunich](https://img.shields.io/badge/Twitter-%40FlutterMunich-1ea1f1.svg?logoWidth=20&labelColor=1ea1f1&color=18202c&style=plastic&logo=twitter&logoColor=white)](https://twitter.com/FlutterMunich "Read updates from Flutter Munich on Twitter")
 [![Badge: Flutter Munich on GitHub: flutter-munich](https://img.shields.io/badge/GitHub-flutter%E2%80%92munich-242a2f.svg?logoWidth=20&labelColor=242a2f&color=3f4448&style=plastic&logo=github&logoColor=white)](https://github.com/flutter-munich/ "Visit Flutter Munich's repositories on GitHub")
+
+-->
