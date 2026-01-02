@@ -6,7 +6,7 @@
 * When I'm not working with Flutter, I'm reading about mobile app development frameworks, I'm learning Rust, building different fun hobby projects with it, and exploring crypto and blockchain topics, often tinkering with text editors and my dev environment 🕊️🦀🤑🤓
 * Outside of programming, I spend time with my beautiful wife and our adorable children 👩🏻‍❤️‍👨🏻🦁🐯
 * If there's extra time, I enjoy running, cooking, and spending time in the garden 🏃🏻‍♂️🍲🫐
-* You can find me on [X](https://x.com/vincevargadev), [LinkedIn](https://www.linkedin.com/in/vincevargadev/), and Farcaster, or visit my website at [vincevarga.dev](https://vincevarga.dev) ✍🏻🗣️💩
+* You can find me on [X](https://x.com/vincevargadev), [LinkedIn](https://www.linkedin.com/in/vincevargadev/), and [Farcaster](https://farcaster.xyz/vincevargadev), or visit my website at [vincevarga.dev](https://vincevarga.dev) ✍🏻🗣️💩
 * Before our first child was born, I was an active member of the Flutter community, [contributing to open-source](https://pub.dev/publishers/dartside.dev/packages), [hosting a podcast](https://flutter101.dev/), [giving talks](https://github.com/vincevargadev/presentations_flutter_dart), and [organizing meetups](https://www.meetup.com/flutter-munich/) 🎤🧑🏻‍💻
 * At the university, I studied Physics and fall in love with programming ⚛
 
