@@ -9,6 +9,7 @@
 * You can find me on [X](https://x.com/vincevargadev), [LinkedIn](https://www.linkedin.com/in/vincevargadev/), and [Farcaster](https://farcaster.xyz/vincevargadev), or visit my website at [vincevarga.dev](https://vincevarga.dev) ✍🏻🗣️💩
 * Before our first child was born, I was an active member of the Flutter community, [contributing to open-source](https://pub.dev/publishers/dartside.dev/packages), [hosting a podcast](https://flutter101.dev/), [giving talks](https://github.com/vincevargadev/presentations_flutter_dart), and [organizing meetups](https://www.meetup.com/flutter-munich/) 🎤🧑🏻‍💻
 * At the university, I studied Physics and fall in love with programming ⚛
+* I speak English (C1), Spanish (C1), German (B2), and of course Hungarian (native) 🇺🇸🇲🇽🇩🇪🇭🇺
 
 <!--
 
